@@ -77,9 +77,9 @@ Contributed to a scalable insurance platform using AWS Serverless technologies.
 
 ## Contact
 
-* **LinkedIn:** Add your LinkedIn profile link here
-* **Upwork:** Add your Upwork profile link here
-* **Email:** Add your email here
+* **LinkedIn:** www.linkedin.com/in/abdul-rauf-67521919b
+* **Upwork:** https://www.upwork.com/freelancers/~01cc5023aa50ee79c9
+* **Email:** raufie384@gmail.com
 
 ---
 
